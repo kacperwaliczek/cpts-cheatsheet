@@ -2,7 +2,7 @@
 
 Interaktywna ściąga komend do egzaminu **HTB CPTS** (Certified Penetration Testing Specialist): ponad 2300 komend ze ścieżki *Penetration Tester* w HTB Academy, z opisami po polsku.
 
-**➡ Wersja online:** https://TWOJ-LOGIN.github.io/cpts-cheatsheet/
+**➡ Wersja online:** https://kacperwaliczek.github.io/cpts-cheatsheet/
 
 ![Podgląd](screenshot.png)
 
